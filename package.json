@@ -1,0 +1,1 @@
+{"name": "minigram", "version": "1.50.0", "scripts": {"start": "node server.js"}, "dependencies": {"ws": "^8.18.0", "lottie-web": "^5.12.2"}, "engines": {"node": ">=18"}}

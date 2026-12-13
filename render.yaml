@@ -1,0 +1,14 @@
+# Render Blueprint: сайт + админка на одном адресе (админка: /admin)
+services:
+  - type: web
+    name: minigram
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /manifest.json
+    envVars:
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: NODE_VERSION
+        value: "20"

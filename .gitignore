@@ -1,0 +1,8 @@
+node_modules/
+data.json
+uploads/
+*.keystore
+*.jks
+.env
+android/
+www/

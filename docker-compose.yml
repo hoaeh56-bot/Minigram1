@@ -1,0 +1,12 @@
+services:
+  minigram:
+    build: .
+    restart: always
+    ports:
+      - "80:3000"
+      - "8080:3001"
+    environment:
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:?задай ADMIN_PASSWORD в .env}
+    volumes:
+      - ./data.json:/app/data.json
+      - ./uploads:/app/uploads
